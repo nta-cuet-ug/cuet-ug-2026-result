@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CUET UG 2026 Score Card</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f6f6f6;
+    min-height:100vh;
+    position:relative;
+}
+
+/* HEADER */
+.top-header{
+    background:#f4f4f4;
+    height:74px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 20px;
+}
+
+.left-logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:12px;
+    line-height:1.2;
+}
+
+.center-title{
+    text-align:center;
+}
+
+.center-title h2{
+    font-size:22px;
+    font-weight:500;
+}
+
+.center-title p{
+    font-size:17px;
+    font-weight:bold;
+}
+
+.right-logo{
+    text-align:right;
+    font-size:12px;
+}
+
+/* DARK BLUE STRIP */
+.blue-strip{
+    height:18px;
+    background:#001f5c;
+}
+
+/* LOGIN CARD */
+.login-wrapper{
+    display:flex;
+    justify-content:center;
+    margin-top:70px;
+}
+
+.login-box{
+    width:480px;
+    background:white;
+    border:1px solid #d9d9d9;
+}
+
+.login-header{
+    background:#00265f;
+    color:white;
+    padding:10px 12px;
+    font-size:16px;
+    font-weight:bold;
+}
+
+.login-body{
+    padding:25px 35px;
+}
+
+.form-row{
+    display:flex;
+    align-items:center;
+    margin-bottom:14px;
+}
+
+.form-row label{
+    width:160px;
+    text-align:right;
+    padding-right:15px;
+    font-size:14px;
+    color:#444;
+}
+
+.form-row input{
+    width:315px;
+    height:30px;
+    border:1px solid #cfcfcf;
+    padding:5px;
+}
+
+.captcha-note{
+    color:#008000;
+    font-weight:bold;
+    font-size:13px;
+}
+
+.captcha-box{
+    width:70px;
+    height:28px;
+    background:#071f8f;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.captcha-row{
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+
+.refresh{
+    color:#2ecc40;
+    font-size:24px;
+    cursor:pointer;
+}
+
+.actions{
+    margin-top:25px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding-left:160px;
+}
+
+.login-btn{
+    background:#1f9d55;
+    color:white;
+    border:none;
+    padding:8px 20px;
+    cursor:pointer;
+    font-size:14px;
+}
+
+.forgot{
+    color:#1d2f91;
+    font-size:14px;
+    text-decoration:underline;
+}
+
+/* FOOTER */
+.footer{
+    position:fixed;
+    bottom:0;
+    width:100%;
+}
+
+.footer-top{
+    height:18px;
+    background:#001f5c;
+}
+
+.footer-bottom{
+    background:#00265f;
+    color:white;
+    text-align:center;
+    font-size:13px;
+    padding:12px;
+}
+</style>
+</head>
+<body>
+
+<div class="top-header">
+
+    <div class="left-logo">
+        <div>
+            <strong>Department of Higher Education</strong><br>
+            Ministry of Education<br>
+            Government of India
+        </div>
+    </div>
+
+    <div class="center-title">
+        <h2>National Testing Agency</h2>
+        <p>Common University Entrance Test [CUET (UG)]-2025</p>
+        <div>Score Card</div>
+    </div>
+
+    <div class="right-logo">
+        <strong>National Testing Agency</strong><br>
+        Efficient • Transparent
+    </div>
+
+</div>
+
+<div class="blue-strip"></div>
+
+<div class="login-wrapper">
+
+    <div class="login-box">
+
+        <div class="login-header">
+            🔒 View Result
+        </div>
+
+        <div class="login-body">
+
+            <div class="form-row">
+                <label>Application Number :</label>
+                <input type="text">
+            </div>
+
+            <div class="form-row">
+                <label>Password :</label>
+                <input type="password">
+            </div>
+
+            <div class="form-row">
+                <label>
+                    Enter CAPTCHA(<span class="captcha-note">case sensitive</span>) :
+                </label>
+                <input type="text">
+            </div>
+
+            <div class="form-row">
+                <label>CAPTCHA :</label>
+
+                <div class="captcha-row">
+                    <div class="captcha-box">3HI2VE</div>
+                    <span class="refresh">↻</span>
+                </div>
+            </div>
+
+            <div class="actions">
+                <button class="login-btn" onclick="window.location.href='https://drive.google.com/file/d/1WaqreipC6yIaTw6fnOjNDhLT24N8ULFs/view?usp=drive_link'">LOGIN</button>
+                <a href="#" class="forgot">Forgot Password ?</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="footer">
+    <div class="footer-top"></div>
+    <div class="footer-bottom">
+        This site is designed and hosted by NIC PEP Division. The contents are
+        provided by NTA. For any further information, please contact NTA.
+    </div>
+</div>
+
+</body>
+</html>
